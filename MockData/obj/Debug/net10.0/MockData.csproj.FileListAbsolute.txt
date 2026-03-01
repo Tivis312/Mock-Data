@@ -1,0 +1,14 @@
+C:\Users\Abgne\OneDrive\Documentos\Meus Projetos\Mock Data\MockData\bin\Debug\net10.0\MockData.exe
+C:\Users\Abgne\OneDrive\Documentos\Meus Projetos\Mock Data\MockData\bin\Debug\net10.0\MockData.deps.json
+C:\Users\Abgne\OneDrive\Documentos\Meus Projetos\Mock Data\MockData\bin\Debug\net10.0\MockData.runtimeconfig.json
+C:\Users\Abgne\OneDrive\Documentos\Meus Projetos\Mock Data\MockData\bin\Debug\net10.0\MockData.dll
+C:\Users\Abgne\OneDrive\Documentos\Meus Projetos\Mock Data\MockData\bin\Debug\net10.0\MockData.pdb
+C:\Users\Abgne\OneDrive\Documentos\Meus Projetos\Mock Data\MockData\obj\Debug\net10.0\MockData.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Abgne\OneDrive\Documentos\Meus Projetos\Mock Data\MockData\obj\Debug\net10.0\MockData.AssemblyInfoInputs.cache
+C:\Users\Abgne\OneDrive\Documentos\Meus Projetos\Mock Data\MockData\obj\Debug\net10.0\MockData.AssemblyInfo.cs
+C:\Users\Abgne\OneDrive\Documentos\Meus Projetos\Mock Data\MockData\obj\Debug\net10.0\MockData.csproj.CoreCompileInputs.cache
+C:\Users\Abgne\OneDrive\Documentos\Meus Projetos\Mock Data\MockData\obj\Debug\net10.0\MockData.dll
+C:\Users\Abgne\OneDrive\Documentos\Meus Projetos\Mock Data\MockData\obj\Debug\net10.0\refint\MockData.dll
+C:\Users\Abgne\OneDrive\Documentos\Meus Projetos\Mock Data\MockData\obj\Debug\net10.0\MockData.pdb
+C:\Users\Abgne\OneDrive\Documentos\Meus Projetos\Mock Data\MockData\obj\Debug\net10.0\MockData.genruntimeconfig.cache
+C:\Users\Abgne\OneDrive\Documentos\Meus Projetos\Mock Data\MockData\obj\Debug\net10.0\ref\MockData.dll
